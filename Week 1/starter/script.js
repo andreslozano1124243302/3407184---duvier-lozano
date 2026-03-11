@@ -1,0 +1,112 @@
+/*
+ * script.js — Ficha de Presentación de Dominio
+ *
+ * Semana 1: ¿Qué es programar? Mi primer JavaScript
+ * Bootcamp JavaScript ES2023
+ *
+ * ============================================
+ * POLÍTICA ANTICOPIA
+ * ============================================
+ * Cada aprendiz trabaja sobre un DOMINIO ÚNICO asignado por el instructor.
+ * Adapta TODOS los TODOs a tu dominio específico.
+ * Copiar la implementación de otro compañero resulta en calificación de cero.
+ *
+ * INSTRUCCIONES:
+ * 1. Confirma con tu instructor cuál es tu dominio asignado
+ * 2. Reemplaza cada [PLACEHOLDER] con la información de TU dominio
+ * 3. Completa cada TODO adaptado a tu contexto
+ * 4. Ejecuta con: node starter/script.js
+ *
+ * NOTA SOBRE LOS EJEMPLOS:
+ * Los comentarios de ayuda usan "Planetario" como dominio de ejemplo
+ * porque NO es un dominio asignable. No copies esos valores —
+ * crea los tuyos basados en tu dominio asignado.
+ */
+
+// ============================================
+// ENCABEZADO — identifica el dominio y la entidad
+// ============================================
+
+// TODO: Cambia el título con el nombre de tu dominio y un identificador
+//Ejemplo (Planetario): '    PLANETARIO MUNICIPAL - FICHA #001    '
+console.log('=========================================');
+console.log('PLATAFORMA DE TELEMEDICINA - FICHA #001');
+console.log('=========================================');
+console.log('');
+
+// ============================================
+// INFORMACIÓN GENERAL
+// ============================================
+
+// Datos básicos que identifican la entidad principal del dominio
+console.log('INFORMACIÓN GENERAL');
+console.log('--------------------');
+
+// TODO: Reemplaza con el nombre de tu entidad principal (string — con comillas)
+console.log('Nombre:          Dr. Andrés Morales - Medicina General');
+
+// TODO: Reemplaza con un código o identificador único (string o number)
+console.log('Código:          TLM-084');
+
+// TODO: Reemplaza con la categoría o tipo de la entidad (string)
+console.log('Categoría:       Salud y Bienestar - Consulta General');
+
+// TODO: Indica el estado actual de la entidad (string)
+console.log('Estado:          Disponible');
+
+console.log('');
+
+// ============================================
+// DETALLES — datos numéricos y booleanos
+// ============================================
+
+// Propiedades específicas con valores numéricos y booleanos
+console.log('DETALLES');
+console.log('--------------------');
+
+// TODO: Reemplaza con un dato numérico relevante para tu dominio (number — sin comillas)
+// Precio de la consulta en pesos colombianos
+console.log('Valor principal:    ', 45000);
+
+// TODO: Reemplaza el 0 por una expresión aritmética que se calcule automáticamente
+// Precio con descuento del 15% para afiliados
+console.log('Valor calculado:    ', 45000 * 0.85);
+
+// TODO: Valor boolean — ¿el médico está disponible para consulta ahora?
+console.log('Estado booleano 1:  ', true);  // disponibleAhora
+
+// TODO: Otro valor boolean — ¿requiere historia clínica previa?
+console.log('Estado booleano 2:  ', false); // requiereHistoriaPrevia
+
+console.log('');
+
+// ============================================
+// RESUMEN DEL DOMINIO
+// ============================================
+
+// Visión general del dominio como sistema, no de una sola entidad
+console.log('RESUMEN DEL DOMINIO');
+console.log('--------------------');
+
+// TODO: Escribe el nombre de tu dominio asignado (string)
+console.log('Dominio:          Plataforma de Telemedicina');
+
+// TODO: ¿Cómo se llama la entidad principal de tu dominio? (string)
+console.log('Entidad:          consulta médica');
+
+// TODO: ¿Cuántos registros tiene tu dominio en total? (number — sin comillas)
+console.log('Total registros:  ', 312);
+
+console.log('');
+
+// ============================================
+// CIERRE
+// ============================================
+
+// Mensaje final del script
+console.log('=========================================');
+
+// TODO: Escribe un mensaje de cierre relacionado con tu dominio (string)
+console.log('  ¡Tu salud conectada con JavaScript!');
+
+console.log('=========================================');
